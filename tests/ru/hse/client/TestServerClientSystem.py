@@ -11,17 +11,18 @@ import pytest
 from ru.hse.client.Client import Client
 
 
-def _wait_port(process, port: int, timeout_s: float = 12.0) -> None:
+def _wait_until_ready(process, log: Path, port: int, timeout_s: float = 12.0) -> None:
+    ready = f"Server is running on http://localhost:{port}".encode()
     deadline = time.monotonic() + timeout_s
     while time.monotonic() < deadline:
         if process.poll() is not None:
-            raise RuntimeError(f"Server exited with code {process.returncode}")
-        try:
-            with socket.create_connection(("127.0.0.1", port), timeout=0.3):
-                return
-        except OSError:
-            time.sleep(0.1)
-    raise RuntimeError(f"Server did not start on port {port} within {timeout_s}s")
+            raise RuntimeError(
+                f"Server exited with code {process.returncode}\n{log.read_text()}"
+            )
+        if ready in log.read_bytes():
+            return
+        time.sleep(0.1)
+    raise RuntimeError(f"Server did not start within {timeout_s}s\n{log.read_text()}")
 
 
 @pytest.fixture(scope="module")
@@ -39,14 +40,17 @@ def server_for_tests(tmp_path_factory):
         sock.bind(("127.0.0.1", 0))
         port = sock.getsockname()[1]
 
-    with subprocess.Popen(
+    workdir = tmp_path_factory.mktemp("accounts")
+    log = workdir / "server.log"
+    with log.open("w") as output, subprocess.Popen(
         [java, "-jar", str(jar), str(port)],
-        cwd=tmp_path_factory.mktemp("accounts"),
+        cwd=workdir,
+        stdout=output,
         stdin=subprocess.PIPE,
         text=True,
     ) as process:
         try:
-            _wait_port(process, port)
+            _wait_until_ready(process, log, port)
             yield f"http://127.0.0.1:{port}"
         finally:
             try:
