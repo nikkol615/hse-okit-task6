@@ -1,0 +1,23 @@
+$ bandit -r src -f custom
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.12.9
+./src/ru/hse/Account.py:15: B311[bandit]: LOW: Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+./src/ru/hse/OperationResponse.py:2: B403[bandit]: LOW: Consider possible security implications associated with pickle module.
+./src/ru/hse/client/AccountManager.py:29: B107[bandit]: LOW: Possible hardcoded password: ''
+./src/ru/hse/client/AccountManager.py:98: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./src/ru/hse/client/AccountManager.py:118: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./src/ru/hse/client/AccountManager.py:139: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./src/ru/hse/client/ApiClient.py:4: B404[bandit]: LOW: Consider possible security implications associated with the subprocess module.
+./src/ru/hse/client/ApiClient.py:25: B113[bandit]: MEDIUM: Call to requests without timeout
+./src/ru/hse/client/ApiClient.py:53: B501[bandit]: HIGH: Call to requests with verify=False disabling SSL certificate checks, security issue.
+./src/ru/hse/client/ApiClient.py:49: B113[bandit]: MEDIUM: Call to requests without timeout
+./src/ru/hse/client/ApiClient.py:69: B113[bandit]: MEDIUM: Call to requests without timeout
+./src/ru/hse/client/ApiClient.py:81: B113[bandit]: MEDIUM: Call to requests without timeout
+./src/ru/hse/client/ApiClient.py:94: B602[bandit]: HIGH: subprocess call with shell=True identified, security issue.
+./src/ru/hse/client/ApiClient.py:97: B602[bandit]: HIGH: subprocess call with shell=True identified, security issue.
+./src/ru/hse/client/ApiClient.py:105: B113[bandit]: MEDIUM: Call to requests without timeout
+./src/ru/hse/client/ApiClient.py:125: B113[bandit]: MEDIUM: Call to requests without timeout
+Exit code: 1

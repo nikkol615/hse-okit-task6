@@ -1,0 +1,206 @@
+$ bandit -r tests -f custom
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.12.9
+./tests/ru/hse/client/TestClientRegression.py:32: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:33: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:41: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:42: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:43: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:49: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:50: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:61: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:62: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:71: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:73: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:77: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:86: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:94: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:106: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestClientRegression.py:112: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:4: B404[bandit]: LOW: Consider possible security implications associated with the subprocess module.
+./tests/ru/hse/client/TestServerClientSystem.py:45: B603[bandit]: LOW: subprocess call - check for execution of untrusted input.
+./tests/ru/hse/client/TestServerClientSystem.py:70: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:71: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:72: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:78: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:82: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:83: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:84: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:91: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:92: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerClientSystem.py:93: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:19: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:30: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:31: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:32: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:38: B105[bandit]: LOW: Possible hardcoded password: 'wrongPassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:54: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:57: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:63: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:66: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:76: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:89: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:92: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:93: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:96: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:99: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:105: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:120: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:123: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:126: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:129: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:132: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:138: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:153: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:156: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:162: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:178: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:181: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:184: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:187: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:190: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:196: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:213: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:216: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:219: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:222: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:225: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:234: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:237: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:240: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:243: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:252: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:255: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:258: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:261: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:270: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:273: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:276: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:279: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:290: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:293: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:296: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:299: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:302: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:313: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:316: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:319: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:322: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:325: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:336: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:339: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:342: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:345: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:348: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:354: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:373: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:376: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:379: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:382: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountManagerAuth.py:385: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:25: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:28: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:31: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:48: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:49: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:52: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:55: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:58: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:84: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:87: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:90: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:103: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:106: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:109: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:129: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:130: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:133: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:159: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:160: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:163: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:166: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:169: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:194: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:197: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:200: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:212: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:215: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:218: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:237: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:238: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:241: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:244: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:247: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:272: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:275: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:278: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessAccountModuleData.py:287: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:20: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:31: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:32: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:46: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:58: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:64: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:83: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:89: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:104: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:110: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:128: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:131: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:134: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:151: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:154: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:155: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:161: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:176: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:187: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:202: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:205: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:211: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:231: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:234: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:235: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:19: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:35: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:39: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:62: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:65: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:79: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:99: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:102: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:108: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:124: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:130: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:150: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:156: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:179: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:182: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:188: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:220: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:234: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:251: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:265: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:292: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:298: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:317: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:320: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:323: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:329: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:350: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:356: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:381: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:387: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:410: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:413: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:419: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:450: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:464: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:481: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:484: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:498: B105[bandit]: LOW: Possible hardcoded password: 'somePassword'
+./tests/ru/hse/client/TestServerlessClientIntegrationData.py:525: B101[bandit]: LOW: Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+
+Exit code: 1

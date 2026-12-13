@@ -1,0 +1,11 @@
+F.                                                                       [100%]
+=================================== FAILURES ===================================
+_____________ TestServerClientSystem.test_client_register_success ______________
+tests/ru/hse/client/TestServerClientSystem.py:67: in test_client_register_success
+    assert account.active_session
+E   assert 0
+E    +  where 0 = <ru.hse.Account.Account object at 0x106c24770>.active_session
+...
+=========================== short test summary info ============================
+FAILED tests/ru/hse/client/TestServerClientSystem.py::TestServerClientSystem::test_client_register_success
+1 failed, 1 passed in 5.81s
